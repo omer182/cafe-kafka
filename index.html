@@ -613,6 +613,10 @@ canvas{border-radius:0}
 @keyframes slam{0%{transform:scale(2.4) rotate(-8deg);opacity:0}100%{transform:none;opacity:1}}
 .signrow,.hero h1,.hero .sub,.hero .cta{animation:titlein .6s ease-out .9s both}
 @keyframes titlein{0%{opacity:0;transform:translateY(14px)}100%{opacity:1;transform:none}}
+/* one quiet credit line at the foot of the front door (never in the lessons) */
+.hfoot{margin:auto 0 -16px;padding-top:18px;font-size:12.5px;color:#BDB3A3;text-shadow:0 1px 3px #14110F;animation:titlein .6s ease-out .9s both}
+.hfoot a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.hfoot a:hover,.hfoot a:focus-visible{color:var(--amber)}
 @media(max-height:620px) and (min-width:901px){.hcast,.hkata{display:none}.hero{min-height:0}}
 /* phones: the crew stands in a smaller row under the button instead of along the screen bottom */
 @media(max-width:900px){
@@ -620,8 +624,9 @@ canvas{border-radius:0}
   .hero{min-height:0;padding-bottom:0}
   .hcast{position:relative;order:9;margin-top:26px;width:100%;--H:min(37vw,280px);justify-content:center;gap:0}
   .hcast .yuki,.hcast .marco,.hcast .kofi,.hcast .henrikw{margin-inline:-1.5%}
+  .hfoot{order:10;margin:0;padding:14px 0 18px}
 }
-@media(prefers-reduced-motion:reduce){.hcast img,.hcast::before,.hero::after,.hkata,.signrow,.hero h1,.hero .sub,.hero .cta{animation:none}}
+@media(prefers-reduced-motion:reduce){.hcast img,.hcast::before,.hero::after,.hkata,.signrow,.hero h1,.hero .sub,.hero .cta,.hfoot{animation:none}}
 .demo{background:linear-gradient(rgba(20,16,13,.72),rgba(20,16,13,.84)),url(cast/bg/kitchen.webp) center 40%/cover}
 
 /* locked controls: faded, no cursor change, not clickable (lessons hand out one action at a time) */
@@ -734,6 +739,7 @@ if (window.SakugaFX) { Object.assign(SakugaFX.P, {fill: '#fff', shade: '#FFD58A'
       <h1>Learn <em>Apache Kafka</em> by running a restaurant kitchen.</h1>
       <p class="sub">No Kafka knowledge needed. You’ll take orders, hire chefs and survive the Friday rush, and every move maps to a real Kafka idea.</p>
       <div class="cta"><sakuga-button class="skb big" id="hstart">Start service</sakuga-button></div>
+      <p class="hfoot">Built by Rio · <a href="https://ko-fi.com/omer182" target="_blank" rel="noopener noreferrer">☕ Support</a></p>
 
 
       <div class="demo" aria-label="A tiny kitchen: orders arrive on a rail and a chef cooks them in order">
