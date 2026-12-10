@@ -2,7 +2,7 @@
 
 **Learn Apache Kafka by running a restaurant kitchen.** Live at [kafka.omersher.com](https://kafka.omersher.com).
 
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/omer182)
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20me-FF5E5B?logo=ko-fi&logoColor=white)](https://ko-fi.com/riothefirst)
 
 No Kafka knowledge needed. You take orders, hire chefs and survive the Friday rush, and every move maps to a real Kafka idea. Switch on **Kafka X-ray** to see the Kafka words under the kitchen words, or open **Code** to watch the matching Node.js + KafkaJS lines light up as the kitchen runs them.
 
